@@ -1,0 +1,52 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime state & private user configs
+hub_config.json
+auto_imported.json
+dispatch_queue.json
+bili_mods_cache.json
+exg_live_cache.json
+vpkmod_state.json
+apex_recoil_cfg.json
+apex_recoil_state.json
+cookies.txt
+bili_cookies.json
+bili_credential.json
+.env
+.env.local
+
+# Runtime directories & backups
+backups/
+logs/
+reinstall_backup/
+share_exports/
+.edge_app_profile/
+
+# Keep empty mods/ folder tracked, ignore local mod assets
+mods/*
+!mods/.gitkeep
+
+# Optional third-party tools (not distributed in this repo)
+tools/EXG/
+tools/SourceBox/
+tools/asterlink.exe
+tools/7za.exe
+
+# Build / temp / OS files
+*.tmp
+*.bak
+*.log
+*.zip
+*.7z
+*.rar
+*.exe
+*.dll
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "cs2_path": "",
+  "download_dir": "",
+  "auto_watch": true,
+  "parse_wait": 5.5,
+  "favorites": [],
+  "custom_servers": [],
+  "asterlink_cal": {},
+  "ui_prefs": {
+    "onboarding_done": true,
+    "visible_mods": {
+      "exg": true,
+      "apex": true,
+      "cs2": true,
+      "radar": true,
+      "reinstall": true
+    },
+    "queue_slot": "vip",
+    "exg_auto_sec": 3,
+    "exg_auto_on": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "星光 FPS 工具箱",
+  "short_name": "星光工具箱",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0e1f",
+  "theme_color": "#13112c",
+  "icons": [
+    {
+      "src": "assets/avatar.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/avatar.ico",
+      "sizes": "256x256",
+      "type": "image/x-icon"
+    }
+  ]
+}
