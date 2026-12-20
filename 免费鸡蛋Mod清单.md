@@ -1,5 +1,7 @@
 # 免费鸡蛋 Mod 清单（CS2 社区服公开索引）
 
+> 说明：本清单仅收录公开 Bilibili 视频链接索引，不托管、不镜像、不分发任何 Mod 文件；各 Mod 版权及权利归原作者所有，本仓库与原作者、Bilibili 及 Valve 无隶属或背书关系。如需下架或修正链接，请通过仓库 Issue 联系维护者。
+
 - 1. CS2 MOD免费鸡蛋 QJB201 绝区零 挽昼 替换 内格夫 绝区零 免费鸡蛋 · https://www.bilibili.com/video/BV18AkQznEyf/
 - 2. 【CS2社区服免费鸡蛋】爱弥斯M4A1MOD1.2版本更新 爱弥斯 免费鸡蛋 · https://www.bilibili.com/video/BV1QjC3zVELm/
 - 3. 【CS2社区服免费鸡蛋】爱弥斯M4A1-自定义动画武器展示 爱弥斯 免费鸡蛋 · https://www.bilibili.com/video/BV1AjCAz3EmP/
