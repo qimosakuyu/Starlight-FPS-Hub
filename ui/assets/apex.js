@@ -142,13 +142,13 @@ const APEX_LO_OPTIONS = [
   },
   {
     id: 'high', flag: '-high', hasVal: false, tier: 'ref', badge: '避坑', badgeCls: 'pill-err',
-    title: '强制高进程优先级（9800X3D 不推荐）',
-    desc: '在 Win11 + 9800X3D 上容易与鼠标轮询、音频中断抢占调度，反而可能导致偶发微卡顿。'
+    title: '强制高进程优先级（现代多核 CPU 不推荐）',
+    desc: '在 Win11 + 现代多核 CPU 上容易与鼠标轮询、音频中断抢占调度，反而可能导致偶发微卡顿。'
   },
   {
     id: 'threads', flag: '-threads', hasVal: true, defVal: '8', placeholder: '8', tier: 'ref', badge: '避坑', badgeCls: 'pill-err',
     title: '手动锁定线程数（过时）',
-    desc: '现代 Apex 会自动调度多核，手动锁线程在 9800X3D 上会拉低 1% Low 帧。'
+    desc: '现代 Apex 会自动调度多核，手动锁线程在现代多核 CPU 上会拉低 1% Low 帧。'
   },
   {
     id: 'preload', flag: '-preload', hasVal: false, tier: 'ref', badge: '过时', badgeCls: 'pill-err',
@@ -275,7 +275,7 @@ function applyApexLoPreset9800() {
   apexLoState.fps_max = { on: true, val: '0' };
   apexLoState.cl_showfps = { on: true, val: '4' };
   renderApexLoList();
-  toast('已套用 9800X3D + RTX 4070 极简低延迟推荐启动项');
+  toast('已套用高配竞技极简低延迟推荐启动项');
 }
 
 function parseApexLoString(rawStr) {
