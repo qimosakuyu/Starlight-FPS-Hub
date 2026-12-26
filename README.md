@@ -87,3 +87,11 @@ python -m unittest discover -s tests -v
    - Apex 视觉参考浮层（`tools/apex_recoil_overlay.py`）仅做纯画面参考显示，不读取游戏内存、不注入进程、不模拟任何键鼠输入；但各游戏服务条款与反作弊系统（VAC / Easy Anti-Cheat 等）对外部覆盖层与配置工具的策略可能随时调整，**请在使用前自行核实合规性并独立承担一切风险**。
 3. **素材与第三方链接**：仓库内索引清单仅引用公开网页链接，不包含任何私密网盘提取码或受版权保护的游戏资产；二次分发前请自行核对所有静态图标、素材与代码的授权许可。
 4. **非商用许可与无担保条款**：本软件依据 [非商用与实质二次开发许可协议](LICENSE)（可自用、可改 UI 与底层逻辑，严禁商用及原样搬运换皮）按「现状」（AS IS）提供，不附带任何明示或默示担保。修改游戏配置文件、分辨率或模组前请保留备份，因使用本工具导致的配置异常、游戏异常或账号风险均由使用者自行承担。
+
+<!-- LEGAL-NOTICE:START -->
+## 补充合规与外链中立声明 / Additional Compliance Notice
+- **纯视觉与配置边界**：仅提供本地公开配置编辑与纯视觉层叠加，零内存读写、零进程注入；游戏条款与 EAC/VAC 反作弊风险由用户自担。
+- **第三方 Mod 外链中立**：仅索引公开社区链接，不托管、不镜像、不打包任何第三方二进制文件，版权归原作者，下载前请自查来源与安全。
+- **免费开源防骗**：本项目采用 MIT 协议在 GitHub 免费开源，二手平台付费链接均非官方渠道，作者不提供付费售后，谨防收费搬运与篡改。
+- **权利人联系与完整条款**：原作者或权利人如有异议请提交 [GitHub Issue](https://github.com/qimosakuyu/Starlight-FPS-Hub/issues) 及时处理；完整条款见 [DISCLAIMER.md](https://github.com/qimosakuyu/qimosakuyu/blob/main/DISCLAIMER.md)。
+<!-- LEGAL-NOTICE:END -->
