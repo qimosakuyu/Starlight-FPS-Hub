@@ -64,7 +64,7 @@ def do_reinstall_backup() -> dict:
             shutil.rmtree(dst_exg)
         shutil.copytree(cs2_cfg / "exgtools", dst_exg)
         copied.append("CS2/exgtools/")
-    return {"ok": True, "copied": copied, "msg": f"全量备份完成，共备份 {len(copied)} 项到 D 盘"}
+    return {"ok": True, "copied": copied, "msg": f"全量备份完成，共备份 {len(copied)} 项到 {_cfg.REINSTALL_DIR}"}
 
 
 def do_reinstall_restore() -> dict:

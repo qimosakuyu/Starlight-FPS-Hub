@@ -429,7 +429,7 @@
           <div class="card" style="margin-bottom:0;">
             <h3 style="margin-bottom:10px;">
               <span>🚀 Apex Steam 启动项勾选器（纯离线）</span>
-              <button class="btn btn-gold btn-sm" onclick="applyApexLoPreset9800()">⚡ 套用 9800X3D+4070 推荐</button>
+              <button class="btn btn-gold btn-sm" onclick="applyApexLoPreset9800()">⚡ 套用高配竞技推荐</button>
             </h3>
             <div class="row" style="gap:8px;margin-bottom:10px;flex-wrap:wrap;">
               <input id="apexLoSearch" class="input" style="flex:1;min-width:170px;" placeholder="搜参数名或中文说明，如 fps / 语音 / 身法..." oninput="renderApexLoList()">
@@ -461,7 +461,7 @@
             <div class="card" style="margin-bottom:0;">
               <h3>
                 <span>导入旧启动项反解析</span>
-                <button class="btn btn-sm" onclick="loadSavedApexLoIntoHelper()">读取工具箱已存</button>
+                <button class="btn btn-sm" onclick="loadSavedApexLoIntoHelper()">读取已存启动项</button>
               </h3>
               <textarea id="apexLoImport" rows="3" placeholder="把你现在 Steam 里的启动项粘进来，点下方按钮自动识别并揪出过时参数..." style="font-family:Consolas,monospace;font-size:12px;"></textarea>
               <div class="row" style="margin-top:8px;gap:6px;">
@@ -566,7 +566,7 @@
         </div>
         <div class="row">
           <button class="btn" onclick="openTarget('mods')">打开 Mod 仓库</button>
-          <button class="btn" onclick="openTarget('cs2_cfg')">打开 CS2 cfg</button>
+          <button class="btn" onclick="openTarget('cs2_cfg')">打开 CS2 CFG</button>
         </div>
       </div>
 
@@ -880,7 +880,7 @@
           <div id="bkStatus" style="font-size:12.5px;color:var(--text-sub);line-height:1.9;margin-bottom:14px;"></div>
           <div class="row" style="gap:10px;flex-wrap:wrap;margin-bottom:10px;padding:7px 9px;background:rgba(14,16,36,0.45);border-radius:8px;font-size:12px;"><span style="color:var(--text-sub);">✅ 搬家清单：</span><label class="row" style="cursor:pointer;"><input type="checkbox" checked> Apex画面/键位</label><label class="row" style="cursor:pointer;"><input type="checkbox" checked> CS2 autoexec/跑图</label><label class="row" style="cursor:pointer;"><input type="checkbox" checked> CS2云存档</label><label class="row" style="cursor:pointer;"><input type="checkbox" checked> EXG轮盘</label></div>
           <div class="row">
-            <button class="btn btn-primary" onclick="reinstallBackup()">📤 重装前：一键备份到 D 盘</button>
+            <button class="btn btn-primary" onclick="reinstallBackup()">📤 重装前：一键全量备份</button>
             <button class="btn btn-gold" onclick="reinstallRestore()">📥 重装后：一键还原并锁只读</button>
           </div>
           <p style="font-size:11.5px;color:var(--text-sub);margin-top:12px;">
