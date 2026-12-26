@@ -7,12 +7,12 @@
 - 3. 【CS2社区服免费鸡蛋】爱弥斯M4A1-自定义动画武器展示 爱弥斯 免费鸡蛋 · https://www.bilibili.com/video/BV1AjCAz3EmP/
 - 4. 【CS2社区服免费鸡蛋】守岸人捷克CZ-自定义动画武器展示 守岸人 免费鸡蛋 · https://www.bilibili.com/video/BV1A7CAz6Ej4/
 - 5. 限时免费鸡蛋 命运2遗言 替换沙鹰Mod 免费鸡蛋 限时 · https://www.bilibili.com/video/BV18G4e6jECP/
-- 6. cs2 modFFAR1 无境空刃 免费鸡蛋 · https://www.bilibili.com/video/BV1jJCQzYEtk/
-- 7. cs2modBLACK SOULS2 M4 虚无少女梅贝尔 （免费鸡蛋） 免费鸡蛋 · https://www.bilibili.com/video/BV1ohC2zSEhi/
+- 6. cs2 mod FFAR1 无境空刃 免费鸡蛋 · https://www.bilibili.com/video/BV1jJCQzYEtk/
+- 7. cs2 mod BLACK SOULS2 M4 虚无少女梅贝尔（免费鸡蛋） · https://www.bilibili.com/video/BV1ohC2zSEhi/
 - 8. 【CS2MOD】雾雨魔理沙-恋色星尘 MW4克洛南鱼鹰替换CS2MP7/M4A1-S/AK47(专属鸡蛋） · https://www.bilibili.com/video/BV1AjC2zcEGr/
-- 9. cs2modCODM 斯塔提克HV-薪炎灼火 (免费鸡蛋) 免费鸡蛋 · https://www.bilibili.com/video/BV1EYywzeEoe/
+- 9. cs2 mod CODM 斯塔提克HV-薪炎灼火 (免费鸡蛋) · https://www.bilibili.com/video/BV1EYywzeEoe/
 - 10. CS2MOD 天戎幻影皮肤 免费鸡蛋 · https://www.bilibili.com/video/BV1imCozUEXi/
-- 11. 【CS2】免费鸡蛋！BAL27-八见奈杏菜主题涂装 替换 aug，充满元气与食欲的一天！ 免费鸡蛋 · https://www.bilibili.com/video/BV1oVC4z8E6t/
+- 11. 【CS2】免费鸡蛋！BAL27-八奈见杏菜主题涂装 替换 aug，充满元气与食欲的一天！ · https://www.bilibili.com/video/BV1oVC4z8E6t/
 - 12. 【CS2MOD】凤笑梦-掌心剧场 MW3普利缪特762替换CS2内格夫/M249（免费鸡蛋） 免费鸡蛋 · https://www.bilibili.com/video/BV1n3CJzUEaW/
 - 13. cs2 mod三角洲白玉暗星 免费鸡蛋 · https://www.bilibili.com/video/BV1kPCBzKETh/
 - 14. CS2MOD CF 雷神(至尊王者之魄) 特效检视 免费鸡蛋 · https://www.bilibili.com/video/BV1U2CGzrEbJ/
@@ -25,7 +25,7 @@
 - 21. CS2 明日方舟迷迭香替换AUG Mod 明日方舟 · https://www.bilibili.com/video/BV1BF4i6AEnd/
 - 22. 【CS2】【蔚蓝档案】一分钟搞定KEI痛枪~ 蔚蓝档案 · https://www.bilibili.com/video/BV1hno1BRE8C/
 - 23. 【CS2 AG2MOD】TTF2 转换者 浊心斯卡蒂 完全体 预告 · https://www.bilibili.com/video/BV1oSCmzxECq/
-- 24. CS2 免费MODISO 汉姆洛克 · https://www.bilibili.com/video/BV1k5CyzXERq/
+- 24. CS2 免费 MOD ISO 汉姆洛克 · https://www.bilibili.com/video/BV1k5CyzXERq/
 - 25. CS2MOD/免费🥚 偶像服玛丽主题 x COD20 速帕里46 替换MP7/MP9 · https://www.bilibili.com/video/BV16GCMzEEHH/
 - 26. cs2mod黑曜审判/辉耀审判 双形态r8 检视切换 · https://www.bilibili.com/video/BV1SYkpzTEp9/
 - 27. CS2 MOD 若叶睦主题双渐变黑伤（免费公开） · https://www.bilibili.com/video/BV1sUyjzSEjR/
